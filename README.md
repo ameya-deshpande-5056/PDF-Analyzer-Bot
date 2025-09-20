@@ -23,8 +23,8 @@ A powerful Python-based tool for analyzing and interacting with PDF documents th
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/yourusername/pdf-analyzer-chatbot.git
-   cd pdf-analyzer-chatbot
+   git clone https://github.com/ameya-deshpande-5056/PDF-Analyzer-Bot.git
+   cd PDF-Analyzer-Bot
    ```
 
 2. Install the required packages:
